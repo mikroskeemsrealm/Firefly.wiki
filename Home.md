@@ -15,7 +15,6 @@ This project tracks BungeeCord, Waterfall (as a base) and Velocity for improveme
 - Adds missing permission nodes for few built in commands (like /bungee)
 - Adds /grestart command (behaves like Spigot's /restart)
 - Generates event handler invokers using ASM (faster than using reflection. Similar to what Paper does)
-- Adds `Event#callEvent()` (borrowed from Paper project)
 - Wraps localization into ConfigurationAdapter
 - Adds KyoriPowered/text API support
 - Configurable command logging
