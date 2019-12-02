@@ -8,6 +8,7 @@ This project tracks BungeeCord, Waterfall (as a base) and Velocity for improveme
 
 ## Current features (may be incomplete)
 
+- Uses Gradle to simplify build process and speed up build time
 - Removes weird modules concept - they already behave like plugins, so what's the point?
 - Adds a way for getting & setting configuration adapters (Upstream: https://github.com/PaperMC/Waterfall/issues/364)
 - Plugins update folder support (behaves like Bukkit's plugin manager)
